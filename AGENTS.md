@@ -27,9 +27,13 @@ Global context: [conloq/.github/PROJECT_CONTEXT.md](https://github.com/conloq/.g
 - Responsive behavior is implemented as CSS media-query blocks in `assets/css/style.css`; change the relevant breakpoint block rather than adding a second styling system.
 - Keep content and section IDs in `index.html` synchronized with the header/footer anchor links (`#sobre-conloq`, `#Section-Equipe`, `#Section-Cerveja`, `#sobre-sistema`, and `#Footer`).
 
+## Flow
+
+- The team flow, from issue to Done, is [`conloq/.github/FLUXO.md`](https://github.com/conloq/.github/blob/main/FLUXO.md); how to implement an issue is [`EXECUCAO-AGENTE.md`](https://github.com/conloq/.github/blob/main/EXECUCAO-AGENTE.md). Take only a `Ready` issue whose body has the line `Validada em <sha> (<data>)`; without it, stop and ask. Branch `<tipo>/<N>-<descricao-curta>` from `origin/main`. The PR needs 1 approval from another person, never the author.
+
 ## Pull requests
 
 - Before `gh pr create` or editing a PR body, read the effective PR template from the base branch: the repository's own `.github/pull_request_template.md` first; only when it does not exist, the organization one in `conloq/.github` (`gh api repos/conloq/.github/contents/.github/pull_request_template.md -q .content | base64 -d`). Never open a PR with a free-form `--body`.
-- Keep every section and DoD item verbatim, written in pt-BR. Tick only the items that apply; leave N/A items unticked with a short note. Use `Closes conloq/mash#N` (or `Fixes` for a bug), or "Relacionada a" for a partial delivery.
+- Keep every section and DoD item verbatim, written in pt-BR. Tick only the items that apply; leave N/A items unticked with a short note. Use `Closes #N` for an issue in this repo, `Closes conloq/<repo>#N` for another repo (or `Fixes` for a bug), or "Relacionada a" for a partial delivery.
 - No `Co-Authored-By` and no "Generated with" line in commits or PR bodies. `gh pr edit` fails on this account (Projects classic GraphQL error): edit the body with `gh api -X PATCH repos/<owner>/<repo>/pulls/<n> -F body=@file`.
 - Full procedure: skill `coordenacao-commit-seguro` (coordination repo).
