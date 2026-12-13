@@ -86,7 +86,7 @@ Também é possível utilizar a extensão Live Server do Visual Studio Code.
 
 ## Desenvolvimento
 
-O fluxo do time, da issue ao Done, está em [`conloq/.github/FLUXO.md`](https://github.com/conloq/.github/blob/main/FLUXO.md). Só pegue issue `Ready` com a linha `Validada em <sha> (<data>)` no corpo. O PR fecha a issue com `Closes #N` e precisa de 1 aprovação de outra pessoa.
+O fluxo do time, da issue ao Done, está em [`conloq/.github/FLUXO.md`](https://github.com/conloq/.github/blob/main/FLUXO.md). Só pegue issue `Ready` com a linha `Validada em <sha> (<data>)` no corpo. O PR fecha a issue com `Closes #N` (issue deste repo) ou `Closes conloq/<repo>#N` (issue de outro repo) e precisa de 1 aprovação de outra pessoa.
 
 Antes de alterar a página:
 
