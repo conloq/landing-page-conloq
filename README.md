@@ -86,9 +86,11 @@ Também é possível utilizar a extensão Live Server do Visual Studio Code.
 
 ## Desenvolvimento
 
+O fluxo do time, da issue ao Done, está em [`conloq/.github/FLUXO.md`](https://github.com/conloq/.github/blob/main/FLUXO.md). Só pegue issue `Ready` com a linha `Validada em <sha> (<data>)` no corpo. O PR fecha a issue com `Closes #N` e precisa de 1 aprovação de outra pessoa.
+
 Antes de alterar a página:
 
-1. Crie uma branch relacionada à tarefa ou issue.
+1. Crie uma branch para a issue, no padrão abaixo.
 2. Mantenha HTML, CSS e JavaScript separados conforme a estrutura existente.
 3. Verifique os caminhos relativos dos assets.
 4. Teste a navegação, o carrossel, os botões e a responsividade.
@@ -96,12 +98,12 @@ Antes de alterar a página:
 
 ## Convenção de branches
 
-Use uma branch por issue, com o prefixo da área responsável:
+Use uma branch por issue, a partir da `main`, no formato `<tipo>/<N>-<descricao-curta>` (o mesmo de todos os repos do Mash):
 
 ```text
-frontend/issue-22-landing-page
-frontend/issue-23-icones-propositos
-design/issue-22-landing-page
+feat/22-landing-page
+feat/23-icones-propositos
+fix/24-menu-mobile
 ```
 
 A branch `main` deve permanecer estável.
